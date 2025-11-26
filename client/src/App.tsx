@@ -8,6 +8,7 @@ import { Navigation } from "./components/Navigation";
 import { Footer } from "./components/Footer";
 import Home from "@/pages/Home";
 import Events from "@/pages/Events";
+import EventDetail from "@/pages/EventDetail";
 import Results from "@/pages/Results";
 import Gallery from "@/pages/Gallery";
 import News from "@/pages/News";
@@ -20,6 +21,7 @@ function Router() {
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/events" component={Events} />
+      <Route path="/events/:id" component={EventDetail} />
       <Route path="/results" component={Results} />
       <Route path="/gallery" component={Gallery} />
       <Route path="/news" component={News} />

@@ -119,9 +119,11 @@ export function EventCard({ event, compact = false }: EventCardProps) {
                 </Button>
               </Link>
             ) : (
-              <Button variant="secondary" className="w-full" data-testid={`button-details-${event.id}`}>
-                View Details
-              </Button>
+              <Link href={`/events/${event.id}`} className="w-full">
+                <Button variant="secondary" className="w-full" data-testid={`button-details-${event.id}`}>
+                  View Details
+                </Button>
+              </Link>
             )}
           </CardFooter>
         )}
