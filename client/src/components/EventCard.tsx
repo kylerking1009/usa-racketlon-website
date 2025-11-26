@@ -38,11 +38,11 @@ export function EventCard({ event, compact = false }: EventCardProps) {
       data-testid={`card-event-${event.id}`}
     >
       {event.imageUrl && !compact && (
-        <div className="aspect-video w-full overflow-hidden">
+        <div className="aspect-video w-full overflow-hidden bg-muted flex items-center justify-center">
           <img
             src={event.imageUrl}
             alt={event.title}
-            className="w-full h-full object-cover"
+            className="w-full h-full object-contain"
           />
         </div>
       )}
