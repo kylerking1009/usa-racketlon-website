@@ -77,7 +77,7 @@ export function EventCard({ event, compact = false }: EventCardProps) {
             <span>{event.location}</span>
           </div>
           {!compact && event.description && (
-            <p className="text-sm text-muted-foreground line-clamp-2">
+            <p className="text-sm text-muted-foreground">
               {event.description}
             </p>
           )}
