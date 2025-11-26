@@ -329,7 +329,7 @@ export class MemStorage implements IStorage {
         content: "Hello!\n\nHope everyone had a lovely year full of racket sports and are enjoying the holiday season!\n\n1) To find the latest news on the USA Racketlon circuit, check out our Instagram and website\n\n2) If you are keen to attend an international event, they are open to all ages/levels! Let us know if you want to compete for TEAM USA at the World Championships in 2025. We would love to send 3 squads to Rotterdam!\n\nUpcoming Events:\n- NYC Women's Singles Racketlon Tournament on Saturday 1/11/25\n- NYC Junior Racketlon Fun Day in Q1\n- Future Tournaments in Canada, Smith College, Stanford University and The MAC club in Portland, Oregon are in the works!\n\n2024 Highlights:\n- Two National Team Squads at World's and our best ever finish!\n- Frequent NYC events + socials for all levels\n- Smith Success! Tournament back at Smith College\n- Swarthmore College Racketlon Junior Camps\n- World Tour Success - TEAM USA has been traveling the world picking up medals in Switzerland, Denmark, France, Norway, India and Lanzarote!\n\nHappy Holidays!",
         date: "2024-12-23",
         author: "USA Racketlon",
-        imageUrl: "/assets/IMG_7477_1764198924104.jpeg",
+        imageUrl: "/assets/IMG_7476_1764199119321.jpeg",
         tags: ["Newsletter", "Holidays", "2024 Highlights"],
       },
       {
