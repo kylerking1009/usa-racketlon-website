@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "./ThemeToggle";
 import { SiFacebook, SiInstagram } from "react-icons/si";
 import { cn } from "@/lib/utils";
-import logoUrl from "@assets/IMG_7470_1764197991450.webp";
+import logoUrl from "@assets/IMG_7471_1764198696413.jpeg";
 
 const navLinks = [
   { href: "/", label: "Home" },
