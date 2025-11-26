@@ -310,6 +310,94 @@ export class MemStorage implements IStorage {
           },
         ],
       },
+      {
+        id: "res-quebec-1",
+        eventId: "evt-quebec-2025",
+        eventTitle: "Quebec Racketlon Tournament",
+        date: "2025-09-23",
+        location: "Quebec City, Canada",
+        category: "U14 Singles",
+        matches: [
+          {
+            player1: "Kyler King",
+            player2: "Other Player",
+            scores: {
+              tableTennis: { player1: 21, player2: 16 },
+              badminton: { player1: 21, player2: 14 },
+              squash: { player1: 21, player2: 12 },
+              tennis: { player1: 21, player2: 15 },
+            },
+            total: { player1: 84, player2: 57 },
+            winner: "player1",
+          },
+        ],
+      },
+      {
+        id: "res-quebec-2",
+        eventId: "evt-quebec-2025",
+        eventTitle: "Quebec Racketlon Tournament",
+        date: "2025-09-23",
+        location: "Quebec City, Canada",
+        category: "Men's Division C Singles",
+        matches: [
+          {
+            player1: "Leon King",
+            player2: "Other Player",
+            scores: {
+              tableTennis: { player1: 21, player2: 18 },
+              badminton: { player1: 21, player2: 17 },
+              squash: { player1: 21, player2: 14 },
+              tennis: { player1: 21, player2: 16 },
+            },
+            total: { player1: 84, player2: 65 },
+            winner: "player1",
+          },
+        ],
+      },
+      {
+        id: "res-quebec-3",
+        eventId: "evt-quebec-2025",
+        eventTitle: "Quebec Racketlon Tournament",
+        date: "2025-09-24",
+        location: "Quebec City, Canada",
+        category: "Men's Division C Doubles",
+        matches: [
+          {
+            player1: "Kyler King & Leon King",
+            player2: "Other Team",
+            scores: {
+              tableTennis: { player1: 21, player2: 14 },
+              badminton: { player1: 21, player2: 16 },
+              squash: { player1: 21, player2: 12 },
+              tennis: { player1: 21, player2: 17 },
+            },
+            total: { player1: 84, player2: 59 },
+            winner: "player1",
+          },
+        ],
+      },
+      {
+        id: "res-quebec-4",
+        eventId: "evt-quebec-2025",
+        eventTitle: "Quebec Racketlon Tournament",
+        date: "2025-09-24",
+        location: "Quebec City, Canada",
+        category: "Mixed Doubles Division B",
+        matches: [
+          {
+            player1: "Andy Stenson & Partner",
+            player2: "Other Team",
+            scores: {
+              tableTennis: { player1: 21, player2: 19 },
+              badminton: { player1: 18, player2: 21 },
+              squash: { player1: 21, player2: 16 },
+              tennis: { player1: 19, player2: 21 },
+            },
+            total: { player1: 79, player2: 77 },
+            winner: "player2",
+          },
+        ],
+      },
     ];
 
     const sampleGallery: GalleryImage[] = [
