@@ -148,8 +148,8 @@ export class MemStorage implements IStorage {
       {
         id: "news-1",
         title: "Team USA Makes Historic World Cup Debut in Rotterdam",
-        excerpt: "For the first time in history, Team USA competed in the Racketlon World Cup, marking a major milestone for the sport in America.",
-        content: "In a historic moment for American racketlon, Team USA made their debut at the 2025 World Cup held in Rotterdam, Netherlands. The team competed against nations from around the world, gaining invaluable experience on the international stage. While the team faced stiff competition from established racketlon powerhouses, the experience has set the foundation for future success. Team USA previously won silver in the 2024 Nations Cup and bronze in 2023.",
+        excerpt: "World Championships 2025 - Team USA Debuts in the World Cup! Our largest contingent had a blast in Rotterdam with an incredible victory over Switzerland!",
+        content: "World Championships 2025 - Team USA Debuts in the World Cup! We sent our largest contingent to Rotterdam and everyone had a blast! One of our teams pulled off a miraculous win over Switzerland, winning by a single point, 143-142 - every point truly counts! Thanks to the heroics of our youngest player, Kyler! The special moment was captured by his Dad.",
         date: "2025-08-03",
         author: "USA Racketlon",
         imageUrl: "/assets/fir_team_photo.jpeg",
