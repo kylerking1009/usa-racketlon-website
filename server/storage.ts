@@ -319,7 +319,7 @@ export class MemStorage implements IStorage {
         content: "Hope everyone has been enjoying a lovely summer!\n\nNEWS AND UPCOMING EVENTS:\n\nWorld Championships 2025 – Team USA Debuts in the World Cup! Our largest contingent had a blast in Rotterdam with an incredible victory over Switzerland!\n\nUpcoming Events:\n- NYC Racketlon Fun Day - Free entry for women!\n- Tournament in Quebec, Canada (September 23-24th)\n- World Tour events in the Canary Islands, Prague and Mumbai!\n\nPlayer Spotlight – Zain Magdon-Ismail: Zain grew up in Albany, NY, where racquet sports weren't just hobbies—they were a way of life. His dad was a national-level badminton player and near-pro in squash. He started playing tennis at age five, then returned to badminton and squash more seriously in college. Now he plays singles #2 in badminton, continues training in squash, and is an emerging star in Racketlon. Despite excellence across four sports, table tennis remains his Achilles' heel! His goal: the U21 World Junior Championships. Keep hitting those balls and birdies!",
         date: "2025-08-13",
         author: "USA Racketlon",
-        imageUrl: "@assets/IMG_7473_1764198924104.jpeg",
+        imageUrl: "/assets/IMG_7469_1764199083405.jpeg",
         tags: ["Newsletter", "Player Spotlight", "Zain", "World Championships"],
       },
       {
@@ -329,7 +329,7 @@ export class MemStorage implements IStorage {
         content: "Hello!\n\nHope everyone had a lovely year full of racket sports and are enjoying the holiday season!\n\n1) To find the latest news on the USA Racketlon circuit, check out our Instagram and website\n\n2) If you are keen to attend an international event, they are open to all ages/levels! Let us know if you want to compete for TEAM USA at the World Championships in 2025. We would love to send 3 squads to Rotterdam!\n\nUpcoming Events:\n- NYC Women's Singles Racketlon Tournament on Saturday 1/11/25\n- NYC Junior Racketlon Fun Day in Q1\n- Future Tournaments in Canada, Smith College, Stanford University and The MAC club in Portland, Oregon are in the works!\n\n2024 Highlights:\n- Two National Team Squads at World's and our best ever finish!\n- Frequent NYC events + socials for all levels\n- Smith Success! Tournament back at Smith College\n- Swarthmore College Racketlon Junior Camps\n- World Tour Success - TEAM USA has been traveling the world picking up medals in Switzerland, Denmark, France, Norway, India and Lanzarote!\n\nHappy Holidays!",
         date: "2024-12-23",
         author: "USA Racketlon",
-        imageUrl: "@assets/IMG_7477_1764198924104.jpeg",
+        imageUrl: "/assets/IMG_7477_1764198924104.jpeg",
         tags: ["Newsletter", "Holidays", "2024 Highlights"],
       },
       {
@@ -339,7 +339,7 @@ export class MemStorage implements IStorage {
         content: "Hello!\n\nHope everyone is enjoying summer and squeezing in lots of racket sports!\n\nRecent Highlights:\n- Smith Success! It was awesome to have a tournament back at Smith College after being away for a few years. There was a large turnout of players from the US and Canada!\n- Swarthmore College Racketlon Junior Camp\n- World Tour Success - TEAM USA has been traveling the world picking up medals in Switzerland, Denmark and France!\n\nUpcoming:\n- TEAM USA is sending two squads to compete in Europe at the end of July!\n- Upcoming NYC Racketlon Events – 8/14 NYC Squash Night @412 Squash Association, Women's Night + Junior Fun Day (Dates TBD)!\n- Canadian Swing – check out upcoming events in Ottawa and Drummondville\n- A Stanford University tournament is in the works!\n\nAs always, stay in touch and let us know about any events in your area!",
         date: "2024-07-20",
         author: "USA Racketlon",
-        imageUrl: "@assets/IMG_7476_1764198924104.jpeg",
+        imageUrl: "/assets/IMG_7476_1764198924104.jpeg",
         tags: ["Newsletter", "Smith College", "World Tour"],
       },
       {
@@ -349,7 +349,7 @@ export class MemStorage implements IStorage {
         content: "Hello,\n\nHope everyone has been enjoying a great 2024 full of racket sports!\n\nPlayer Spotlight – Andrew Leung: Andrew was born and raised in Brooklyn, New York. He fell in love with tennis at a street fair and competed across NYC. At 12, he discovered squash and became hooked by the speed, angles, and tactics. He played on his high school varsity team and later for Amherst College. After meeting Patrick Moran, he was introduced to Racketlon and played his first tournament in 2022 at Smith College. He's been an active TEAM USA member ever since, competing on the European circuit and helping Team USA achieve a 3rd place finish at the World Team Championships!\n\nKey Highlights:\n- World Championships Success in London and Rotterdam! Team USA's best ever finish in the team event!\n- Racketlon Summer Camps at Swarthmore and college credit classes at Wesleyan!\n- NYC community growing with recurring events!\n- Slots available for World Tour event at Smith College!\n\nAs always, stay in touch and let us know about any events in your area!",
         date: "2024-04-01",
         author: "USA Racketlon",
-        imageUrl: "@assets/IMG_7475_1764198924104.jpeg",
+        imageUrl: "/assets/IMG_7475_1764198924104.jpeg",
         tags: ["Newsletter", "Player Spotlight", "Andrew Leung", "World Championships"],
       },
       {
@@ -359,7 +359,7 @@ export class MemStorage implements IStorage {
         content: "Big events are upcoming end of July and Early August with doubles world championships in London and singles/team world championships in Rotterdam! A large contingent of US based players are making the trek.\n\nUS BASED PLAYERS ON THE WORLD TOUR\nUS players have been making quite the splash! Stephanie Chung and Pat Moran earned medals in the Canary Islands and Finland! Mikhail Kazantsev won a medal at the Thailand Open! Katrin Maldre added to her collection at the French Open! Stephanie Chung has been continuing her Euro Tour claiming podium finishes in Denmark, Germany and Switzerland!\n\nWOMEN'S RACKETLON NIGHT\nIn honor of women's month, we hosted a women's only racketlon night at Waterline Square in NYC. 25 talented athletes gave the sport a go! We even added pickleball and spikeball as bonus events!\n\nNYC EVENING BATTLES\nMore new players have emerged through various fun days in the Upper West Side of NYC. This has morphed into competitive round robin evenings. Congrats to recent winners Noel Mathew and Nivrith Sekhar!\n\nPLAYER SPOTLIGHT: ALEX PORUSH\nAlex's journey has been one of discovery and passion. From playing tennis in Virginia to becoming a champion in table tennis, then discovering squash at 25, he joined the US National Racketlon team in 2022 and secured the team's historic gold medal at the world championships in Graz, Austria that summer!",
         date: "2023-07-15",
         author: "USA Racketlon",
-        imageUrl: "@assets/IMG_7473_1764198924104.jpeg",
+        imageUrl: "/assets/IMG_7473_1764198924104.jpeg",
         tags: ["Newsletter", "World Championships", "Player Spotlight", "Alex Porush"],
       },
     ];
