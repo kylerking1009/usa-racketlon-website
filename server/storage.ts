@@ -174,7 +174,7 @@ export class MemStorage implements IStorage {
         content: "Zain is one of Team USA's brightest stars in racketlon. With dedication to excellence across all four sports - table tennis, badminton, squash, and tennis - Zain has consistently performed at the highest levels of national and international competition. His versatility and competitive spirit exemplify what it takes to succeed in this unique sport. Keep hitting those balls and birdies!",
         date: "2025-11-26",
         author: "USA Racketlon",
-        imageUrl: "/images/squash_player_racket_d0ec15f6.jpg",
+        imageUrl: "/assets/zain_badminton.jpeg",
         tags: ["Player Spotlight", "Team USA", "Elite"],
       },
       {
