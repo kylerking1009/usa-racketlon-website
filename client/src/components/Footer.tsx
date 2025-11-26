@@ -97,15 +97,19 @@ export function Footer() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="font-semibold" style={{ fontFamily: 'var(--font-display)' }}>Get Involved</h3>
+            <h3 className="font-semibold" style={{ fontFamily: 'var(--font-display)' }}>Support USA Racketlon</h3>
             <p className="text-sm text-muted-foreground">
-              Interested in hosting a tournament or joining the racketlon community?
+              Help us grow racketlon in America! Your donation supports tournaments, player development, and community initiatives.
             </p>
-            <Link href="/contact">
-              <Button variant="default" size="sm" data-testid="button-get-involved">
-                Get in Touch
+            <a
+              href="https://usaracketlon.org/donate"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Button variant="default" size="sm" data-testid="button-donate">
+                Donate Now
               </Button>
-            </Link>
+            </a>
           </div>
         </div>
 
