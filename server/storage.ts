@@ -115,7 +115,7 @@ export class MemStorage implements IStorage {
         venue: "Swarthmore College",
         description: "A week-long racketlon training camp for players looking to improve their skills across all four sports. Expert coaching and match play included.",
         status: "past",
-        imageUrl: "/images/sports_team_group_ce_ec64e4f8.jpg",
+        imageUrl: "/images/table_tennis_player__f4c21479.jpg",
         categories: ["Training Camp"],
       },
       {
@@ -214,7 +214,7 @@ export class MemStorage implements IStorage {
         content: "The 2025 tournament calendar is now available! This year features more events than ever, with tournaments in Massachusetts, New York, Pennsylvania, Oregon, and more. Whether you're looking for a local fun day or a World Tour competition, there's something for everyone.",
         date: "2024-12-01",
         author: "USA Racketlon",
-        imageUrl: "/images/sports_tournament_co_b502b13b.jpg",
+        imageUrl: "/images/tennis_player_action_64b0566d.jpg",
         tags: ["Calendar", "Tournaments", "2025 Season"],
       },
     ];
