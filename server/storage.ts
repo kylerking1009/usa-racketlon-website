@@ -339,7 +339,7 @@ export class MemStorage implements IStorage {
         content: "Hello!\n\nHope everyone is enjoying summer and squeezing in lots of racket sports!\n\nRecent Highlights:\n- Smith Success! It was awesome to have a tournament back at Smith College after being away for a few years. There was a large turnout of players from the US and Canada!\n- Swarthmore College Racketlon Junior Camp\n- World Tour Success - TEAM USA has been traveling the world picking up medals in Switzerland, Denmark and France!\n\nUpcoming:\n- TEAM USA is sending two squads to compete in Europe at the end of July!\n- Upcoming NYC Racketlon Events – 8/14 NYC Squash Night @412 Squash Association, Women's Night + Junior Fun Day (Dates TBD)!\n- Canadian Swing – check out upcoming events in Ottawa and Drummondville\n- A Stanford University tournament is in the works!\n\nAs always, stay in touch and let us know about any events in your area!",
         date: "2024-07-20",
         author: "USA Racketlon",
-        imageUrl: "/assets/IMG_7476_1764198924104.jpeg",
+        imageUrl: "/assets/IMG_7477_1764199136885.jpeg",
         tags: ["Newsletter", "Smith College", "World Tour"],
       },
       {
