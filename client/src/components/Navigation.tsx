@@ -10,7 +10,7 @@ import logoUrl from "@assets/IMG_7471_1764198696413.jpeg";
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/events", label: "Events" },
-  { href: "/results", label: "Results" },
+  { href: "/partners", label: "Partners" },
   { href: "/gallery", label: "Gallery" },
   { href: "/news", label: "News" },
   { href: "/about", label: "About" },
