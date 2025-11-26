@@ -38,11 +38,11 @@ export function EventCard({ event, compact = false }: EventCardProps) {
       data-testid={`card-event-${event.id}`}
     >
       {event.imageUrl && !compact && (
-        <div className="aspect-video w-full overflow-hidden bg-muted flex items-center justify-center">
+        <div className="w-full overflow-hidden bg-muted flex items-center justify-center">
           <img
             src={event.imageUrl}
             alt={event.title}
-            className="w-full h-full object-contain"
+            className="w-full h-auto object-contain"
           />
         </div>
       )}
@@ -52,7 +52,7 @@ export function EventCard({ event, compact = false }: EventCardProps) {
           <div className="flex items-start justify-between gap-2">
             <div className="space-y-1">
               <h3 className={cn(
-                "font-semibold leading-tight",
+                "font-semibold",
                 compact ? "text-base" : "text-lg"
               )} style={{ fontFamily: 'var(--font-display)' }}>
                 {event.title}
