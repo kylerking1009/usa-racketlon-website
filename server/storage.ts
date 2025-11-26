@@ -35,6 +35,18 @@ export class MemStorage implements IStorage {
   private seedData() {
     const sampleEvents: Event[] = [
       {
+        id: "evt-fir-2026",
+        title: "FIR Racketlon World Tour 2026",
+        date: "2026-02-06",
+        location: "Multiple Countries",
+        venue: "Around the World",
+        description: "The FIR Racketlon World Tour 2026 features tournaments across the globe including New Zealand, Hong Kong, Poland, Switzerland, Denmark, Turkey, Germany, Austria, Czech Republic, and more. Team USA players are invited to compete in these prestigious international events.",
+        registrationUrl: "https://www.racketlon.net",
+        status: "upcoming",
+        imageUrl: "/assets/fir_world_tour_2026.jpeg",
+        categories: ["World Tour", "International", "Multiple Events"],
+      },
+      {
         id: "evt-0",
         title: "NYC Racketlon Tournament",
         date: "2025-12-13",
