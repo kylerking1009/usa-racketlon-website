@@ -2,6 +2,7 @@ import { Calendar, MapPin, ExternalLink } from "lucide-react";
 import { Card, CardContent, CardFooter, CardHeader } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Link } from "wouter";
 import type { Event } from "@shared/schema";
 import { cn } from "@/lib/utils";
 
@@ -112,9 +113,11 @@ export function EventCard({ event, compact = false }: EventCardProps) {
                 </Button>
               </a>
             ) : event.status === "past" ? (
-              <Button variant="outline" className="w-full" data-testid={`button-results-${event.id}`}>
-                View Results
-              </Button>
+              <Link href={`/results?event=${event.id}`} className="w-full">
+                <Button variant="outline" className="w-full" data-testid={`button-results-${event.id}`}>
+                  View Results
+                </Button>
+              </Link>
             ) : (
               <Button variant="secondary" className="w-full" data-testid={`button-details-${event.id}`}>
                 View Details

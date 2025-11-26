@@ -6,19 +6,30 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { ResultsTable } from "@/components/ResultsTable";
 import type { TournamentResult } from "@shared/schema";
 import { useState } from "react";
+import { useLocation } from "wouter";
 
 export default function Results() {
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
+  const [, params] = useLocation();
+  
+  // Get event ID from URL params if present
+  const searchParams = new URLSearchParams(window.location.search);
+  const eventId = searchParams.get("event");
 
   const { data: results, isLoading } = useQuery<TournamentResult[]>({
     queryKey: ["/api/results"],
   });
 
-  const categories = results 
-    ? [...new Set(results.map(r => r.category))]
+  // Filter by event ID first (if provided), then by category
+  const eventFilteredResults = eventId 
+    ? results?.filter(r => r.eventId === eventId) || []
+    : results || [];
+
+  const categories = eventFilteredResults
+    ? [...new Set(eventFilteredResults.map(r => r.category))]
     : [];
 
-  const filteredResults = results?.filter(
+  const filteredResults = eventFilteredResults?.filter(
     r => selectedCategory === "all" || r.category === selectedCategory
   ) || [];
 
