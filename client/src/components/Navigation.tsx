@@ -1,8 +1,9 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "./ThemeToggle";
+import { SiFacebook, SiInstagram } from "react-icons/si";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
@@ -55,7 +56,35 @@ export function Navigation() {
             ))}
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-4">
+            <div className="hidden lg:flex items-center gap-2">
+              <span className="text-sm font-medium">Follow Us</span>
+              <a
+                href="https://facebook.com/usaracketlon"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="link-nav-facebook"
+              >
+                <Button variant="ghost" size="icon" className="hover:text-primary">
+                  <SiFacebook className="h-6 w-6" />
+                </Button>
+              </a>
+              <a
+                href="https://instagram.com/usaracketlon"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="link-nav-instagram"
+              >
+                <Button variant="ghost" size="icon" className="hover:text-primary">
+                  <SiInstagram className="h-6 w-6" />
+                </Button>
+              </a>
+              <a href="mailto:usaracketlon@gmail.com" data-testid="link-nav-email">
+                <Button variant="ghost" size="icon" className="hover:text-primary">
+                  <Mail className="h-6 w-6" />
+                </Button>
+              </a>
+            </div>
             <ThemeToggle />
             <Button
               variant="ghost"
@@ -75,7 +104,7 @@ export function Navigation() {
       </div>
 
       {mobileMenuOpen && (
-        <div className="md:hidden border-t border-border/40 bg-background">
+        <div className="lg:hidden border-t border-border/40 bg-background">
           <nav className="flex flex-col p-4 gap-1">
             {navLinks.map((link) => (
               <Link
@@ -95,6 +124,36 @@ export function Navigation() {
                 </Button>
               </Link>
             ))}
+            <div className="border-t border-border/40 mt-4 pt-4">
+              <div className="text-sm font-medium mb-3">Follow Us</div>
+              <div className="flex gap-2">
+                <a
+                  href="https://facebook.com/usaracketlon"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="link-mobile-facebook"
+                >
+                  <Button variant="ghost" size="icon" className="hover:text-primary">
+                    <SiFacebook className="h-6 w-6" />
+                  </Button>
+                </a>
+                <a
+                  href="https://instagram.com/usaracketlon"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="link-mobile-instagram"
+                >
+                  <Button variant="ghost" size="icon" className="hover:text-primary">
+                    <SiInstagram className="h-6 w-6" />
+                  </Button>
+                </a>
+                <a href="mailto:usaracketlon@gmail.com" data-testid="link-mobile-email">
+                  <Button variant="ghost" size="icon" className="hover:text-primary">
+                    <Mail className="h-6 w-6" />
+                  </Button>
+                </a>
+              </div>
+            </div>
           </nav>
         </div>
       )}
