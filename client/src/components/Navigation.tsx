@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "./ThemeToggle";
 import { SiFacebook, SiInstagram } from "react-icons/si";
 import { cn } from "@/lib/utils";
+import logoUrl from "@assets/generated_images/usa_racketlon_professional_logo_design.png";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -25,14 +26,14 @@ export function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="flex h-16 items-center justify-between gap-4">
           <Link href="/" className="flex items-center gap-2" data-testid="link-home-logo">
-            <div className="flex items-center gap-1">
-              <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-sm">USA</span>
-              </div>
-              <span className="font-bold text-lg hidden sm:inline" style={{ fontFamily: 'var(--font-display)' }}>
-                Racketlon
-              </span>
-            </div>
+            <img 
+              src={logoUrl} 
+              alt="USA Racketlon" 
+              className="h-10 w-10 object-contain"
+            />
+            <span className="font-bold text-lg hidden sm:inline" style={{ fontFamily: 'var(--font-display)' }}>
+              Racketlon
+            </span>
           </Link>
 
           <nav className="hidden md:flex items-center gap-1">
