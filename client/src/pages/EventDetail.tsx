@@ -163,8 +163,8 @@ export default function EventDetail() {
                 </div>
               )}
 
-              <div className="border-t pt-8 flex gap-4">
-                {event.status === "registration_open" && event.registrationUrl ? (
+              {event.status === "registration_open" && event.registrationUrl && (
+                <div className="border-t pt-8 flex gap-4">
                   <a
                     href={event.registrationUrl}
                     target="_blank"
@@ -175,14 +175,8 @@ export default function EventDetail() {
                       <ExternalLink className="h-5 w-5" />
                     </Button>
                   </a>
-                ) : event.status === "past" ? (
-                  <Link href={`/results?event=${event.id}`}>
-                    <Button size="lg" variant="outline">
-                      View Results
-                    </Button>
-                  </Link>
-                ) : null}
-              </div>
+                </div>
+              )}
             </div>
           </Card>
         </div>

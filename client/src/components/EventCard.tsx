@@ -112,12 +112,6 @@ export function EventCard({ event, compact = false }: EventCardProps) {
                   <ExternalLink className="h-4 w-4 ml-2" />
                 </Button>
               </a>
-            ) : event.status === "past" ? (
-              <Link href={`/results?event=${event.id}`} className="w-full">
-                <Button variant="outline" className="w-full" data-testid={`button-results-${event.id}`}>
-                  View Results
-                </Button>
-              </Link>
             ) : (
               <Link href={`/events/${event.id}`} className="w-full">
                 <Button variant="secondary" className="w-full" data-testid={`button-details-${event.id}`}>
