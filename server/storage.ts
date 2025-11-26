@@ -1,20 +1,340 @@
-import { type User, type InsertUser } from "@shared/schema";
+import type { 
+  User, InsertUser, Event, NewsArticle, TournamentResult, GalleryImage 
+} from "@shared/schema";
 import { randomUUID } from "crypto";
-
-// modify the interface with any CRUD methods
-// you might need
 
 export interface IStorage {
   getUser(id: string): Promise<User | undefined>;
   getUserByUsername(username: string): Promise<User | undefined>;
   createUser(user: InsertUser): Promise<User>;
+  getEvents(): Promise<Event[]>;
+  getEventById(id: string): Promise<Event | undefined>;
+  getNews(): Promise<NewsArticle[]>;
+  getNewsById(id: string): Promise<NewsArticle | undefined>;
+  getResults(): Promise<TournamentResult[]>;
+  getResultById(id: string): Promise<TournamentResult | undefined>;
+  getGallery(): Promise<GalleryImage[]>;
 }
 
 export class MemStorage implements IStorage {
   private users: Map<string, User>;
+  private events: Map<string, Event>;
+  private news: Map<string, NewsArticle>;
+  private results: Map<string, TournamentResult>;
+  private gallery: Map<string, GalleryImage>;
 
   constructor() {
     this.users = new Map();
+    this.events = new Map();
+    this.news = new Map();
+    this.results = new Map();
+    this.gallery = new Map();
+    this.seedData();
+  }
+
+  private seedData() {
+    const sampleEvents: Event[] = [
+      {
+        id: "evt-1",
+        title: "Massachusetts Racket Masters 2025",
+        date: "2025-04-12",
+        endDate: "2025-04-13",
+        location: "Northampton, MA",
+        venue: "Smith College Athletic Center",
+        description: "Join us for the annual Massachusetts Racket Masters tournament! This World Tour event features players from across the Northeast competing in all skill categories. Registration includes lunch on both days.",
+        registrationUrl: "https://fir.tournamentsoftware.com",
+        status: "registration_open",
+        imageUrl: "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=800",
+        categories: ["Men's Elite", "Women's Elite", "Men's Amateur", "Women's Amateur", "Mixed Doubles"],
+      },
+      {
+        id: "evt-2",
+        title: "NYC Racketlon Fun Day",
+        date: "2025-05-10",
+        location: "New York, NY",
+        venue: "Brooklyn Racquet Club",
+        description: "A casual introduction to racketlon for players of all levels. Free entry for women! Perfect for first-timers wanting to experience all four sports in a friendly, low-pressure environment.",
+        status: "upcoming",
+        imageUrl: "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=800",
+        categories: ["Open", "Beginners"],
+      },
+      {
+        id: "evt-3",
+        title: "Portland Open 2025",
+        date: "2025-06-21",
+        endDate: "2025-06-22",
+        location: "Portland, OR",
+        venue: "Multnomah Athletic Club",
+        description: "The Pacific Northwest's premier racketlon event returns! Two days of competition with players from across the West Coast.",
+        status: "upcoming",
+        imageUrl: "https://images.unsplash.com/photo-1545809074-59472b3f5ecc?w=800",
+        categories: ["Men's Elite", "Women's Open", "Seniors 50+", "Mixed Doubles"],
+      },
+      {
+        id: "evt-4",
+        title: "Swarthmore Summer Camp",
+        date: "2025-07-14",
+        endDate: "2025-07-18",
+        location: "Swarthmore, PA",
+        venue: "Swarthmore College",
+        description: "A week-long racketlon training camp for players looking to improve their skills across all four sports. Expert coaching and match play included.",
+        status: "upcoming",
+        imageUrl: "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?w=800",
+        categories: ["Training Camp"],
+      },
+      {
+        id: "evt-5",
+        title: "FIR World Championships 2025",
+        date: "2025-07-28",
+        endDate: "2025-08-03",
+        location: "Rotterdam, Netherlands",
+        venue: "Rotterdam Sport Center",
+        description: "The pinnacle of racketlon competition. Team USA will compete against the world's best in both individual and team events.",
+        registrationUrl: "https://fir.tournamentsoftware.com",
+        status: "registration_open",
+        imageUrl: "https://images.unsplash.com/photo-1461896836934-eba5d2b21e98?w=800",
+        categories: ["World Championships", "Nations Cup"],
+      },
+      {
+        id: "evt-6",
+        title: "Smith College World Tour Event 2024",
+        date: "2024-10-15",
+        endDate: "2024-10-16",
+        location: "Northampton, MA",
+        venue: "Smith College Athletic Center",
+        description: "A successful World Tour event featuring players from across the Americas.",
+        status: "past",
+        imageUrl: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+        categories: ["Men's Elite", "Women's Elite", "Amateur"],
+      },
+      {
+        id: "evt-7",
+        title: "NYC Fall Open 2024",
+        date: "2024-09-21",
+        location: "New York, NY",
+        venue: "Manhattan Racquet Club",
+        description: "A great fall tournament with strong local participation.",
+        status: "past",
+        imageUrl: "https://images.unsplash.com/photo-1519861531473-9200262188bf?w=800",
+        categories: ["Open", "Beginners"],
+      },
+    ];
+
+    const sampleNews: NewsArticle[] = [
+      {
+        id: "news-1",
+        title: "Team USA Makes Historic World Cup Debut in Rotterdam",
+        excerpt: "For the first time in history, Team USA competed in the Racketlon World Cup, marking a major milestone for the sport in America.",
+        content: "In a historic moment for American racketlon, Team USA made their debut at the 2025 World Cup held in Rotterdam, Netherlands. The team competed against nations from around the world, gaining invaluable experience on the international stage. While the team faced stiff competition from established racketlon powerhouses, the experience has set the foundation for future success. Team USA previously won silver in the 2024 Nations Cup and bronze in 2023.",
+        date: "2025-08-03",
+        author: "USA Racketlon",
+        imageUrl: "https://images.unsplash.com/photo-1461896836934-eba5d2b21e98?w=800",
+        tags: ["World Cup", "Team USA", "International"],
+      },
+      {
+        id: "news-2",
+        title: "Joanne and Steph Claim Bronze at Doubles World Championships",
+        excerpt: "US #1 and #2 ranked women capture bronze medal in elite doubles competition in London.",
+        content: "American players Joanne and Steph delivered an outstanding performance at the Racketlon Doubles World Championships, securing the bronze medal in the Women's Elite category. This marks another significant achievement for USA Racketlon on the international stage and demonstrates the growing competitiveness of American players.",
+        date: "2024-11-15",
+        author: "USA Racketlon",
+        imageUrl: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800",
+        tags: ["Doubles", "World Championships", "Bronze Medal"],
+      },
+      {
+        id: "news-3",
+        title: "Smith College Hosts Successful World Tour Event",
+        excerpt: "The Northampton tournament drew players from across the Americas for a weekend of high-level competition.",
+        content: "Smith College in Northampton, Massachusetts, played host to a successful World Tour event that attracted players from across the United States, Canada, and beyond. The tournament featured competition in multiple categories and showcased the growing popularity of racketlon in the Northeast.",
+        date: "2024-10-17",
+        author: "USA Racketlon",
+        imageUrl: "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=800",
+        tags: ["World Tour", "Smith College", "Tournament"],
+      },
+      {
+        id: "news-4",
+        title: "Wesleyan University Offers Racketlon for Credit",
+        excerpt: "Students can now earn academic credit while learning all four racket sports at Wesleyan University.",
+        content: "In a first for American higher education, Wesleyan University now offers racketlon as a for-credit physical education course. Students learn all four sports while competing against classmates in a fun, educational environment. This initiative is part of USA Racketlon's effort to introduce the sport to younger generations.",
+        date: "2024-09-05",
+        author: "USA Racketlon",
+        imageUrl: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800",
+        tags: ["Education", "Wesleyan", "Youth Development"],
+      },
+      {
+        id: "news-5",
+        title: "2025 Tournament Calendar Announced",
+        excerpt: "USA Racketlon releases the schedule for the upcoming season with events across the country.",
+        content: "The 2025 tournament calendar is now available! This year features more events than ever, with tournaments in Massachusetts, New York, Pennsylvania, Oregon, and more. Whether you're looking for a local fun day or a World Tour competition, there's something for everyone.",
+        date: "2024-12-01",
+        author: "USA Racketlon",
+        imageUrl: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=800",
+        tags: ["Calendar", "Tournaments", "2025 Season"],
+      },
+    ];
+
+    const sampleResults: TournamentResult[] = [
+      {
+        id: "res-1",
+        eventId: "evt-6",
+        eventTitle: "Smith College World Tour Event 2024",
+        date: "2024-10-16",
+        location: "Northampton, MA",
+        category: "Men's Elite",
+        matches: [
+          {
+            player1: "Michael Chen",
+            player2: "David Wilson",
+            scores: {
+              tableTennis: { player1: 21, player2: 15 },
+              badminton: { player1: 18, player2: 21 },
+              squash: { player1: 21, player2: 17 },
+              tennis: { player1: 21, player2: 14 },
+            },
+            total: { player1: 81, player2: 67 },
+            winner: "player1",
+          },
+          {
+            player1: "James Rodriguez",
+            player2: "Michael Chen",
+            scores: {
+              tableTennis: { player1: 19, player2: 21 },
+              badminton: { player1: 21, player2: 18 },
+              squash: { player1: 17, player2: 21 },
+              tennis: { player1: 15, player2: 21 },
+            },
+            total: { player1: 72, player2: 81 },
+            winner: "player2",
+          },
+        ],
+      },
+      {
+        id: "res-2",
+        eventId: "evt-6",
+        eventTitle: "Smith College World Tour Event 2024",
+        date: "2024-10-16",
+        location: "Northampton, MA",
+        category: "Women's Elite",
+        matches: [
+          {
+            player1: "Joanne Miller",
+            player2: "Steph Williams",
+            scores: {
+              tableTennis: { player1: 21, player2: 18 },
+              badminton: { player1: 19, player2: 21 },
+              squash: { player1: 21, player2: 16 },
+              tennis: { player1: 18, player2: 21 },
+            },
+            total: { player1: 79, player2: 76 },
+            winner: "player1",
+          },
+        ],
+      },
+      {
+        id: "res-3",
+        eventId: "evt-7",
+        eventTitle: "NYC Fall Open 2024",
+        date: "2024-09-21",
+        location: "New York, NY",
+        category: "Open",
+        matches: [
+          {
+            player1: "Robert Taylor",
+            player2: "Chris Anderson",
+            scores: {
+              tableTennis: { player1: 21, player2: 12 },
+              badminton: { player1: 21, player2: 19 },
+              squash: { player1: 18, player2: 21 },
+              tennis: { player1: 21, player2: 17 },
+            },
+            total: { player1: 81, player2: 69 },
+            winner: "player1",
+          },
+          {
+            player1: "Sarah Johnson",
+            player2: "Emily Davis",
+            scores: {
+              tableTennis: { player1: 15, player2: 21 },
+              badminton: { player1: 21, player2: 18 },
+              squash: { player1: 21, player2: 14 },
+              tennis: { player1: 19, player2: 21 },
+            },
+            total: { player1: 76, player2: 74 },
+            winner: "player1",
+          },
+        ],
+      },
+    ];
+
+    const sampleGallery: GalleryImage[] = [
+      {
+        id: "img-1",
+        url: "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=800",
+        caption: "Intense table tennis action at the Smith College World Tour",
+        eventId: "evt-6",
+        eventName: "Smith College World Tour 2024",
+        date: "2024-10-15",
+      },
+      {
+        id: "img-2",
+        url: "https://images.unsplash.com/photo-1613918431703-aa50889e3be5?w=800",
+        caption: "Badminton doubles match in full swing",
+        eventId: "evt-6",
+        eventName: "Smith College World Tour 2024",
+        date: "2024-10-15",
+      },
+      {
+        id: "img-3",
+        url: "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=800",
+        caption: "Squash court action during the semifinals",
+        eventId: "evt-6",
+        eventName: "Smith College World Tour 2024",
+        date: "2024-10-16",
+      },
+      {
+        id: "img-4",
+        url: "https://images.unsplash.com/photo-1545809074-59472b3f5ecc?w=800",
+        caption: "Tennis serves to close out the match",
+        eventId: "evt-6",
+        eventName: "Smith College World Tour 2024",
+        date: "2024-10-16",
+      },
+      {
+        id: "img-5",
+        url: "https://images.unsplash.com/photo-1519861531473-9200262188bf?w=800",
+        caption: "Players gathering for group photo at NYC Open",
+        eventId: "evt-7",
+        eventName: "NYC Fall Open 2024",
+        date: "2024-09-21",
+      },
+      {
+        id: "img-6",
+        url: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800",
+        caption: "Medal ceremony celebration",
+        eventId: "evt-7",
+        eventName: "NYC Fall Open 2024",
+        date: "2024-09-21",
+      },
+      {
+        id: "img-7",
+        url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+        caption: "Team USA preparing for World Championships",
+        eventName: "Team USA Training 2024",
+        date: "2024-07-15",
+      },
+      {
+        id: "img-8",
+        url: "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?w=800",
+        caption: "Swarthmore Summer Camp participants",
+        eventName: "Swarthmore Camp 2024",
+        date: "2024-07-20",
+      },
+    ];
+
+    sampleEvents.forEach(event => this.events.set(event.id, event));
+    sampleNews.forEach(article => this.news.set(article.id, article));
+    sampleResults.forEach(result => this.results.set(result.id, result));
+    sampleGallery.forEach(image => this.gallery.set(image.id, image));
   }
 
   async getUser(id: string): Promise<User | undefined> {
@@ -32,6 +352,42 @@ export class MemStorage implements IStorage {
     const user: User = { ...insertUser, id };
     this.users.set(id, user);
     return user;
+  }
+
+  async getEvents(): Promise<Event[]> {
+    return Array.from(this.events.values()).sort((a, b) => 
+      new Date(b.date).getTime() - new Date(a.date).getTime()
+    );
+  }
+
+  async getEventById(id: string): Promise<Event | undefined> {
+    return this.events.get(id);
+  }
+
+  async getNews(): Promise<NewsArticle[]> {
+    return Array.from(this.news.values()).sort((a, b) => 
+      new Date(b.date).getTime() - new Date(a.date).getTime()
+    );
+  }
+
+  async getNewsById(id: string): Promise<NewsArticle | undefined> {
+    return this.news.get(id);
+  }
+
+  async getResults(): Promise<TournamentResult[]> {
+    return Array.from(this.results.values()).sort((a, b) => 
+      new Date(b.date).getTime() - new Date(a.date).getTime()
+    );
+  }
+
+  async getResultById(id: string): Promise<TournamentResult | undefined> {
+    return this.results.get(id);
+  }
+
+  async getGallery(): Promise<GalleryImage[]> {
+    return Array.from(this.gallery.values()).sort((a, b) => 
+      new Date(b.date).getTime() - new Date(a.date).getTime()
+    );
   }
 }
 
