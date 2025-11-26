@@ -152,7 +152,7 @@ export class MemStorage implements IStorage {
         content: "In a historic moment for American racketlon, Team USA made their debut at the 2025 World Cup held in Rotterdam, Netherlands. The team competed against nations from around the world, gaining invaluable experience on the international stage. While the team faced stiff competition from established racketlon powerhouses, the experience has set the foundation for future success. Team USA previously won silver in the 2024 Nations Cup and bronze in 2023.",
         date: "2025-08-03",
         author: "USA Racketlon",
-        imageUrl: "/images/sports_team_group_ce_908496ea.jpg",
+        imageUrl: "/assets/fir_team_photo.jpeg",
         tags: ["World Cup", "Team USA", "International"],
       },
       {
