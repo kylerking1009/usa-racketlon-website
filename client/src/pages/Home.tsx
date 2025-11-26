@@ -8,7 +8,6 @@ import { SportIconsRow } from "@/components/SportIcons";
 import { EventCard } from "@/components/EventCard";
 import { NewsCard } from "@/components/NewsCard";
 import heroImage from "@assets/generated_images/racketlon_player_action_shot.png";
-import worldTourImage from "@assets/IMG_7460_1764199204682.jpeg";
 import type { Event, NewsArticle, GalleryImage } from "@shared/schema";
 
 function HeroSection() {
@@ -194,36 +193,6 @@ function UpcomingEventsSection() {
   );
 }
 
-function WorldTourSection() {
-  return (
-    <section className="py-16 md:py-24 bg-muted/30">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="mb-10">
-          <h2 
-            className="text-3xl md:text-4xl font-bold mb-2"
-            style={{ fontFamily: 'var(--font-display)' }}
-            data-testid="text-worldtour-title"
-          >
-            FIR Racketlon World Tour 2026
-          </h2>
-          <p className="text-muted-foreground">
-            International tournaments and championships across the globe
-          </p>
-        </div>
-
-        <Card className="overflow-hidden hover-elevate">
-          <img 
-            src={worldTourImage} 
-            alt="FIR Racketlon World Tour 2026 Schedule"
-            className="w-full h-auto"
-            data-testid="img-worldtour-schedule"
-          />
-        </Card>
-      </div>
-    </section>
-  );
-}
-
 function LatestNewsSection() {
   const { data: news, isLoading } = useQuery<NewsArticle[]>({
     queryKey: ["/api/news"],
@@ -338,7 +307,6 @@ export default function Home() {
       <HeroSection />
       <AboutSection />
       <UpcomingEventsSection />
-      <WorldTourSection />
       <LatestNewsSection />
       <CTASection />
     </main>
