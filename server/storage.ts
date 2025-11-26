@@ -43,7 +43,7 @@ export class MemStorage implements IStorage {
         description: "The FIR Racketlon World Tour 2026 features tournaments across the globe including New Zealand, Hong Kong, Poland, Switzerland, Denmark, Turkey, Germany, Austria, Czech Republic, and more. Team USA players are invited to compete in these prestigious international events.",
         registrationUrl: "https://www.racketlon.net",
         status: "upcoming",
-        imageUrl: "/assets/fir_world_tour_2026.jpeg",
+        imageUrl: "/assets/IMG_7460_1764199448966.jpeg",
         categories: ["World Tour", "International", "Multiple Events"],
       },
       {
