@@ -65,7 +65,7 @@ export class MemStorage implements IStorage {
         endDate: "2025-09-24",
         location: "Quebec City, Canada",
         venue: "Quebec Sports Complex",
-        description: "Join us for an exciting tournament in Quebec! Experience all four racket sports in a competitive yet friendly environment. Multiple categories available for all skill levels.",
+        description: "Three team members represented the USA in the Canadian racketlon tournament, the only event that replaces squash with pickleball.",
         status: "past",
         imageUrl: "/images/tennis_player_action_c128ea0f.jpg",
         categories: ["Open", "Men's Elite", "Women's Elite", "Amateur"],
