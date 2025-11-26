@@ -44,7 +44,7 @@ export class MemStorage implements IStorage {
         description: "Join us for the annual Massachusetts Racket Masters tournament! This World Tour event features players from across the Northeast competing in all skill categories. Registration includes lunch on both days.",
         registrationUrl: "https://fir.tournamentsoftware.com",
         status: "registration_open",
-        imageUrl: "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=800",
+        imageUrl: "/images/table_tennis_player__f4c21479.jpg",
         categories: ["Men's Elite", "Women's Elite", "Men's Amateur", "Women's Amateur", "Mixed Doubles"],
       },
       {
@@ -55,7 +55,7 @@ export class MemStorage implements IStorage {
         venue: "Brooklyn Racquet Club",
         description: "A casual introduction to racketlon for players of all levels. Free entry for women! Perfect for first-timers wanting to experience all four sports in a friendly, low-pressure environment.",
         status: "upcoming",
-        imageUrl: "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=800",
+        imageUrl: "/images/badminton_player_act_fcb19431.jpg",
         categories: ["Open", "Beginners"],
       },
       {
@@ -67,7 +67,7 @@ export class MemStorage implements IStorage {
         venue: "Multnomah Athletic Club",
         description: "The Pacific Northwest's premier racketlon event returns! Two days of competition with players from across the West Coast.",
         status: "upcoming",
-        imageUrl: "https://images.unsplash.com/photo-1545809074-59472b3f5ecc?w=800",
+        imageUrl: "/images/squash_player_racket_a2f1fec0.jpg",
         categories: ["Men's Elite", "Women's Open", "Seniors 50+", "Mixed Doubles"],
       },
       {
@@ -79,7 +79,7 @@ export class MemStorage implements IStorage {
         venue: "Swarthmore College",
         description: "A week-long racketlon training camp for players looking to improve their skills across all four sports. Expert coaching and match play included.",
         status: "upcoming",
-        imageUrl: "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?w=800",
+        imageUrl: "/images/sports_team_group_ce_ec64e4f8.jpg",
         categories: ["Training Camp"],
       },
       {
@@ -92,7 +92,7 @@ export class MemStorage implements IStorage {
         description: "The pinnacle of racketlon competition. Team USA will compete against the world's best in both individual and team events.",
         registrationUrl: "https://fir.tournamentsoftware.com",
         status: "registration_open",
-        imageUrl: "https://images.unsplash.com/photo-1461896836934-eba5d2b21e98?w=800",
+        imageUrl: "/images/sports_tournament_co_98068f70.jpg",
         categories: ["World Championships", "Nations Cup"],
       },
       {
@@ -104,7 +104,7 @@ export class MemStorage implements IStorage {
         venue: "Smith College Athletic Center",
         description: "A successful World Tour event featuring players from across the Americas.",
         status: "past",
-        imageUrl: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+        imageUrl: "/images/tennis_player_action_64b0566d.jpg",
         categories: ["Men's Elite", "Women's Elite", "Amateur"],
       },
       {
@@ -115,7 +115,7 @@ export class MemStorage implements IStorage {
         venue: "Manhattan Racquet Club",
         description: "A great fall tournament with strong local participation.",
         status: "past",
-        imageUrl: "https://images.unsplash.com/photo-1519861531473-9200262188bf?w=800",
+        imageUrl: "/images/badminton_player_act_5c1f9376.jpg",
         categories: ["Open", "Beginners"],
       },
     ];
@@ -128,7 +128,7 @@ export class MemStorage implements IStorage {
         content: "In a historic moment for American racketlon, Team USA made their debut at the 2025 World Cup held in Rotterdam, Netherlands. The team competed against nations from around the world, gaining invaluable experience on the international stage. While the team faced stiff competition from established racketlon powerhouses, the experience has set the foundation for future success. Team USA previously won silver in the 2024 Nations Cup and bronze in 2023.",
         date: "2025-08-03",
         author: "USA Racketlon",
-        imageUrl: "https://images.unsplash.com/photo-1461896836934-eba5d2b21e98?w=800",
+        imageUrl: "/images/sports_team_group_ce_908496ea.jpg",
         tags: ["World Cup", "Team USA", "International"],
       },
       {
@@ -138,7 +138,7 @@ export class MemStorage implements IStorage {
         content: "American players Joanne and Steph delivered an outstanding performance at the Racketlon Doubles World Championships, securing the bronze medal in the Women's Elite category. This marks another significant achievement for USA Racketlon on the international stage and demonstrates the growing competitiveness of American players.",
         date: "2024-11-15",
         author: "USA Racketlon",
-        imageUrl: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800",
+        imageUrl: "/images/tennis_player_action_c128ea0f.jpg",
         tags: ["Doubles", "World Championships", "Bronze Medal"],
       },
       {
@@ -148,7 +148,7 @@ export class MemStorage implements IStorage {
         content: "Smith College in Northampton, Massachusetts, played host to a successful World Tour event that attracted players from across the United States, Canada, and beyond. The tournament featured competition in multiple categories and showcased the growing popularity of racketlon in the Northeast.",
         date: "2024-10-17",
         author: "USA Racketlon",
-        imageUrl: "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=800",
+        imageUrl: "/images/table_tennis_player__19c111e9.jpg",
         tags: ["World Tour", "Smith College", "Tournament"],
       },
       {
@@ -158,7 +158,7 @@ export class MemStorage implements IStorage {
         content: "In a first for American higher education, Wesleyan University now offers racketlon as a for-credit physical education course. Students learn all four sports while competing against classmates in a fun, educational environment. This initiative is part of USA Racketlon's effort to introduce the sport to younger generations.",
         date: "2024-09-05",
         author: "USA Racketlon",
-        imageUrl: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800",
+        imageUrl: "/images/squash_player_racket_d0ec15f6.jpg",
         tags: ["Education", "Wesleyan", "Youth Development"],
       },
       {
@@ -168,7 +168,7 @@ export class MemStorage implements IStorage {
         content: "The 2025 tournament calendar is now available! This year features more events than ever, with tournaments in Massachusetts, New York, Pennsylvania, Oregon, and more. Whether you're looking for a local fun day or a World Tour competition, there's something for everyone.",
         date: "2024-12-01",
         author: "USA Racketlon",
-        imageUrl: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=800",
+        imageUrl: "/images/sports_tournament_co_b502b13b.jpg",
         tags: ["Calendar", "Tournaments", "2025 Season"],
       },
     ];
@@ -269,7 +269,7 @@ export class MemStorage implements IStorage {
     const sampleGallery: GalleryImage[] = [
       {
         id: "img-1",
-        url: "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=800",
+        url: "/images/table_tennis_player__f4c21479.jpg",
         caption: "Intense table tennis action at the Smith College World Tour",
         eventId: "evt-6",
         eventName: "Smith College World Tour 2024",
@@ -277,15 +277,15 @@ export class MemStorage implements IStorage {
       },
       {
         id: "img-2",
-        url: "https://images.unsplash.com/photo-1613918431703-aa50889e3be5?w=800",
-        caption: "Badminton doubles match in full swing",
+        url: "/images/badminton_player_act_fcb19431.jpg",
+        caption: "Badminton singles match in full swing",
         eventId: "evt-6",
         eventName: "Smith College World Tour 2024",
         date: "2024-10-15",
       },
       {
         id: "img-3",
-        url: "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=800",
+        url: "/images/squash_player_racket_a2f1fec0.jpg",
         caption: "Squash court action during the semifinals",
         eventId: "evt-6",
         eventName: "Smith College World Tour 2024",
@@ -293,7 +293,7 @@ export class MemStorage implements IStorage {
       },
       {
         id: "img-4",
-        url: "https://images.unsplash.com/photo-1545809074-59472b3f5ecc?w=800",
+        url: "/images/tennis_player_action_64b0566d.jpg",
         caption: "Tennis serves to close out the match",
         eventId: "evt-6",
         eventName: "Smith College World Tour 2024",
@@ -301,7 +301,7 @@ export class MemStorage implements IStorage {
       },
       {
         id: "img-5",
-        url: "https://images.unsplash.com/photo-1519861531473-9200262188bf?w=800",
+        url: "/images/sports_team_group_ce_ec64e4f8.jpg",
         caption: "Players gathering for group photo at NYC Open",
         eventId: "evt-7",
         eventName: "NYC Fall Open 2024",
@@ -309,25 +309,53 @@ export class MemStorage implements IStorage {
       },
       {
         id: "img-6",
-        url: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800",
-        caption: "Medal ceremony celebration",
+        url: "/images/sports_team_group_ce_908496ea.jpg",
+        caption: "Team celebration after the finals",
         eventId: "evt-7",
         eventName: "NYC Fall Open 2024",
         date: "2024-09-21",
       },
       {
         id: "img-7",
-        url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-        caption: "Team USA preparing for World Championships",
+        url: "/images/table_tennis_player__19c111e9.jpg",
+        caption: "Table tennis warmup before competition",
         eventName: "Team USA Training 2024",
         date: "2024-07-15",
       },
       {
         id: "img-8",
-        url: "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?w=800",
-        caption: "Swarthmore Summer Camp participants",
+        url: "/images/badminton_player_act_5c1f9376.jpg",
+        caption: "Badminton practice session",
         eventName: "Swarthmore Camp 2024",
         date: "2024-07-20",
+      },
+      {
+        id: "img-9",
+        url: "/images/squash_player_racket_d0ec15f6.jpg",
+        caption: "Squash training at the summer camp",
+        eventName: "Swarthmore Camp 2024",
+        date: "2024-07-21",
+      },
+      {
+        id: "img-10",
+        url: "/images/tennis_player_action_c128ea0f.jpg",
+        caption: "Tennis match at the World Tour event",
+        eventName: "Smith College World Tour 2024",
+        date: "2024-10-16",
+      },
+      {
+        id: "img-11",
+        url: "/images/sports_tournament_co_98068f70.jpg",
+        caption: "Tournament venue setup",
+        eventName: "NYC Fall Open 2024",
+        date: "2024-09-21",
+      },
+      {
+        id: "img-12",
+        url: "/images/sports_tournament_co_b502b13b.jpg",
+        caption: "Athletes competing in the championship round",
+        eventName: "Smith College World Tour 2024",
+        date: "2024-10-16",
       },
     ];
 
