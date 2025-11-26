@@ -11,6 +11,7 @@ export async function registerRoutes(
   
   // Serve stock images statically
   app.use("/images", express.static(path.join(process.cwd(), "attached_assets/stock_images")));
+  app.use("/assets", express.static(path.join(process.cwd(), "attached_assets")));
   
   app.get("/api/events", async (req, res) => {
     try {

@@ -35,6 +35,18 @@ export class MemStorage implements IStorage {
   private seedData() {
     const sampleEvents: Event[] = [
       {
+        id: "evt-0",
+        title: "NYC Racketlon Tournament",
+        date: "2025-12-13",
+        location: "New York, NY",
+        venue: "400 W 61st, New York, NY 10023",
+        description: "Join us for the NYC Racketlon Tournament! Open to all levels. $60 per person entry, with 50% discount for women. Tournament runs from 5:30 PM to 9:30 PM. Experience all four racket sports in one exciting evening!",
+        registrationUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdHGshnJg0p3xNHNAEUKNzGiKILuW9vXmgZb35EEI1ZmgNePg/viewform",
+        status: "registration_open",
+        imageUrl: "/assets/IMG_7455_1764192516302.png",
+        categories: ["Open", "All Levels"],
+      },
+      {
         id: "evt-1",
         title: "Massachusetts Racket Masters 2025",
         date: "2025-04-12",
