@@ -75,6 +75,14 @@ export interface GalleryImage {
   photographer?: string;
 }
 
+export interface Partner {
+  id: string;
+  name: string;
+  description: string;
+  logoUrl?: string;
+  link?: string;
+}
+
 export interface ContactInfo {
   email: string;
   facebook: string;

@@ -20,7 +20,7 @@ export default function Partners() {
               style={{ fontFamily: 'var(--font-display)' }}
               data-testid="text-partners-page-title"
             >
-              Our Partners
+              Partners & Sponsorship
             </h1>
             <p className="text-lg text-muted-foreground">
               USA Racketlon works with amazing organizations and individuals who share our passion for racket sports.
@@ -34,17 +34,35 @@ export default function Partners() {
           <h2 
             className="text-2xl md:text-3xl font-bold mb-8"
             style={{ fontFamily: 'var(--font-display)' }}
-            data-testid="text-partners-sponsors"
+            data-testid="text-sponsors-heading"
           >
-            Sponsorship Opportunities
+            Calling All Sponsors!
           </h2>
-          <p className="text-muted-foreground mb-6">
-            USA Racketlon is looking for sponsors to help expand the North American Tour and grow racketlon across the United States. We offer a multitude of sponsorship opportunities that benefit both USA Racketlon and our partners.
-          </p>
-          <p className="text-muted-foreground mb-8">
-            If you or someone you know is interested in sponsoring a USA Racketlon event or series of events, please{' '}
-            <a href="mailto:usaracketlon@gmail.com" className="text-primary hover:underline">contact us</a> for a full list of available opportunities.
-          </p>
+          <div className="space-y-6 text-muted-foreground max-w-3xl">
+            <p>
+              Hello everyone! USA Racketlon has been looking at ways in which we can continue to expand and improve the North American Tour, as well as Racketlon in the US in general.
+            </p>
+            <p>
+              As with all new projects, funding contributes largely to the tournaments and opportunities we can provide. This is where you may be able to help us!
+            </p>
+            <p>
+              We are excited to announce a multitude of new sponsorship opportunities that will benefit both us and our chosen partners. This means we get to keep making USA Racketlon bigger and better whilst helping to promote our partner companies along the way.
+            </p>
+            <h3 
+              className="text-xl font-semibold text-foreground mt-8"
+              style={{ fontFamily: 'var(--font-display)' }}
+              data-testid="text-sponsorship-interest"
+            >
+              Interested in learning more about sponsorship opportunities?
+            </h3>
+            <p>
+              If you are interested or know someone who would be interested in sponsoring a USA Racketlon event, or series of events, contact us at{' '}
+              <a href="mailto:usaracketlon@gmail.com" className="text-primary hover:underline font-medium" data-testid="link-sponsor-email">
+                usaracketlon@gmail.com
+              </a>{' '}
+              for a full list of available opportunities.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -53,14 +71,14 @@ export default function Partners() {
           <h2 
             className="text-2xl md:text-3xl font-bold mb-12"
             style={{ fontFamily: 'var(--font-display)' }}
-            data-testid="text-partners-current"
+            data-testid="text-our-partners"
           >
-            Current Partners
+            Our Partners
           </h2>
 
           {isLoading ? (
             <div className="grid md:grid-cols-2 gap-8">
-              {[1, 2, 3, 4].map((i) => (
+              {[1, 2].map((i) => (
                 <Card key={i} className="p-8">
                   <Skeleton className="h-8 w-48 mb-4" />
                   <Skeleton className="h-4 w-full mb-2" />
@@ -70,7 +88,7 @@ export default function Partners() {
               ))}
             </div>
           ) : partners && partners.length > 0 ? (
-            <div className="grid md:grid-cols-2 gap-8">
+            <div className="space-y-8">
               {partners.map((partner) => (
                 <Card key={partner.id} className="p-8 hover-elevate" data-testid={`card-partner-${partner.id}`}>
                   {partner.logoUrl && (
@@ -82,7 +100,7 @@ export default function Partners() {
                     />
                   )}
                   <h3 
-                    className="text-xl font-semibold mb-3"
+                    className="text-xl font-semibold mb-3 text-foreground"
                     style={{ fontFamily: 'var(--font-display)' }}
                     data-testid={`text-partner-name-${partner.id}`}
                   >
@@ -94,7 +112,7 @@ export default function Partners() {
                       partner.name
                     )}
                   </h3>
-                  <p className="text-muted-foreground text-sm">{partner.description}</p>
+                  <p className="text-muted-foreground whitespace-pre-line">{partner.description}</p>
                   {partner.link && (
                     <a href={partner.link} target="_blank" rel="noopener noreferrer">
                       <Button variant="outline" size="sm" className="mt-4" data-testid={`button-partner-link-${partner.id}`}>
@@ -128,7 +146,7 @@ export default function Partners() {
                 style={{ fontFamily: 'var(--font-display)' }}
                 data-testid="text-partners-cta-title"
               >
-                Interested in Becoming a Partner?
+                Ready to Partner With Us?
               </h2>
               <p className="text-muted-foreground mb-6">
                 We'd love to work with organizations and individuals who share our passion for racketlon and racket sports.
