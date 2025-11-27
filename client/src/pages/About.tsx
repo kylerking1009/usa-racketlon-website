@@ -29,30 +29,45 @@ export default function About() {
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="grid lg:grid-cols-2 gap-12 items-start">
-            <div>
-              <h2 
-                className="text-3xl font-bold mb-6"
-                style={{ fontFamily: 'var(--font-display)' }}
-              >
-                What is Racketlon?
-              </h2>
-              <div className="prose prose-lg text-muted-foreground space-y-4">
-                <p>
-                  Racketlon is a unique combination sport where players compete in 
-                  <strong> table tennis, badminton, squash, and tennis</strong> against 
-                  the same opponent in a single match. It's the ultimate test of all-around 
-                  racket sport ability!
-                </p>
-                <p>
-                  The concept is simple: play each sport to 21 points, then add up your 
-                  total score across all four. The player with the most points wins. 
-                  This format rewards versatility and creates exciting comebacks.
-                </p>
-                <p>
-                  Whether you're a specialist in one sport or a jack-of-all-trades, 
-                  racketlon offers a unique competitive experience that will challenge 
-                  and delight you.
-                </p>
+            <div className="space-y-6">
+              <div>
+                <h2 
+                  className="text-3xl font-bold mb-6"
+                  style={{ fontFamily: 'var(--font-display)' }}
+                >
+                  What is Racketlon?
+                </h2>
+                <div className="prose prose-lg text-muted-foreground space-y-4">
+                  <p>
+                    Racketlon is a unique combination sport where players compete in 
+                    <strong> table tennis, badminton, squash, and tennis</strong> against 
+                    the same opponent in a single match. It's the ultimate test of all-around 
+                    racket sport ability!
+                  </p>
+                  <p>
+                    The concept is simple: play each sport to 21 points, then add up your 
+                    total score across all four. The player with the most points wins. 
+                    This format rewards versatility and creates exciting comebacks.
+                  </p>
+                  <p>
+                    Whether you're a specialist in one sport or a jack-of-all-trades, 
+                    racketlon offers a unique competitive experience that will challenge 
+                    and delight you.
+                  </p>
+                </div>
+              </div>
+              <div className="aspect-video w-full rounded-lg overflow-hidden">
+                <iframe
+                  width="100%"
+                  height="100%"
+                  src="https://www.youtube.com/embed/7ADlmDdT2R4"
+                  title="What is Racketlon?"
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  className="w-full h-full"
+                  data-testid="embed-youtube-racketlon-video"
+                />
               </div>
             </div>
 
