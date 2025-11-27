@@ -99,7 +99,7 @@ export function Footer() {
               Help us grow racketlon in America! Your donation supports tournaments, player development, and community initiatives.
             </p>
             <a
-              href="https://usaracketlon.org/donate"
+              href="https://www.zeffy.com/en-US/donation-form/support-usa-racketlon"
               target="_blank"
               rel="noopener noreferrer"
             >
