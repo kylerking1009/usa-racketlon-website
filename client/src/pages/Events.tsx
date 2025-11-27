@@ -88,24 +88,34 @@ export default function Events() {
 
             <TabsContent value="past">
               {isLoading ? (
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                  {[1, 2, 3].map((i) => (
-                    <Card key={i} className="overflow-hidden">
-                      <Skeleton className="h-48 w-full" />
-                      <div className="p-4 space-y-3">
-                        <Skeleton className="h-6 w-3/4" />
-                        <Skeleton className="h-4 w-1/2" />
-                        <Skeleton className="h-4 w-2/3" />
-                      </div>
-                    </Card>
+                <div className="space-y-3">
+                  {[1, 2, 3, 4, 5].map((i) => (
+                    <Skeleton key={i} className="h-6 w-full" />
                   ))}
                 </div>
               ) : pastEvents.length > 0 ? (
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                  {pastEvents.map((event) => (
-                    <EventCard key={event.id} event={event} />
-                  ))}
-                </div>
+                <Card className="p-8">
+                  <h3 
+                    className="text-xl font-semibold mb-6 text-foreground"
+                    style={{ fontFamily: 'var(--font-display)' }}
+                    data-testid="text-past-events-heading"
+                  >
+                    Past Events
+                  </h3>
+                  <div className="space-y-3 text-muted-foreground">
+                    {pastEvents
+                      .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+                      .map((event) => {
+                        const month = new Date(event.date).toLocaleDateString('en-US', { month: 'numeric', year: '2-digit' });
+                        const worldTour = event.categories.includes('World Tour') ? ' (PART OF THE WORLD TOUR)' : '';
+                        return (
+                          <div key={event.id} data-testid={`text-past-event-${event.id}`}>
+                            {month} – {event.title} – {event.location}{worldTour}
+                          </div>
+                        );
+                      })}
+                  </div>
+                </Card>
               ) : (
                 <Card className="p-12 text-center">
                   <Calendar className="h-12 w-12 mx-auto text-muted-foreground mb-4" />
