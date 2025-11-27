@@ -10,6 +10,7 @@ import Home from "@/pages/Home";
 import Events from "@/pages/Events";
 import EventDetail from "@/pages/EventDetail";
 import Partners from "@/pages/Partners";
+import TeamUSA from "@/pages/TeamUSA";
 import Gallery from "@/pages/Gallery";
 import News from "@/pages/News";
 import About from "@/pages/About";
@@ -23,6 +24,7 @@ function Router() {
       <Route path="/events" component={Events} />
       <Route path="/events/:id" component={EventDetail} />
       <Route path="/partners" component={Partners} />
+      <Route path="/team-usa" component={TeamUSA} />
       <Route path="/gallery" component={Gallery} />
       <Route path="/news" component={News} />
       <Route path="/news/:id" component={News} />
