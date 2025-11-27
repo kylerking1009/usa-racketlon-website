@@ -45,6 +45,14 @@ export default function TeamUSA() {
                   We sent our largest contingent to Rotterdam and everyone had a blast! 
                   One of our teams pulled off a miraculous win over Switzerland, winning by a single point, 143-142 - 
                   every point truly counts! Thanks to the heroics of our youngest player, Kyler!
+                  <a 
+                    href="https://www.racketlon.net/2025/07/29/usa-debuts-in-the-world-cup/" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-primary hover:underline ml-1"
+                  >
+                    Read more
+                  </a>
                 </p>
               </CardContent>
             </Card>
