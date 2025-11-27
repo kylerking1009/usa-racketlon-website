@@ -57,9 +57,6 @@ export function Footer() {
               <Link href="/events" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-footer-events">
                 Upcoming Events
               </Link>
-              <Link href="/results" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-footer-results">
-                Tournament Results
-              </Link>
               <Link href="/gallery" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-footer-gallery">
                 Photo Gallery
               </Link>
