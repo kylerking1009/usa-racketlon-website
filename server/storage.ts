@@ -1,5 +1,5 @@
 import type { 
-  User, InsertUser, Event, NewsArticle, TournamentResult, GalleryImage 
+  User, InsertUser, Event, NewsArticle, TournamentResult, GalleryImage, Partner 
 } from "@shared/schema";
 import { randomUUID } from "crypto";
 
@@ -14,6 +14,7 @@ export interface IStorage {
   getResults(): Promise<TournamentResult[]>;
   getResultById(id: string): Promise<TournamentResult | undefined>;
   getGallery(): Promise<GalleryImage[]>;
+  getPartners(): Promise<Partner[]>;
 }
 
 export class MemStorage implements IStorage {
@@ -22,6 +23,7 @@ export class MemStorage implements IStorage {
   private news: Map<string, NewsArticle>;
   private results: Map<string, TournamentResult>;
   private gallery: Map<string, GalleryImage>;
+  private partners: Map<string, Partner>;
 
   constructor() {
     this.users = new Map();
@@ -29,6 +31,7 @@ export class MemStorage implements IStorage {
     this.news = new Map();
     this.results = new Map();
     this.gallery = new Map();
+    this.partners = new Map();
     this.seedData();
   }
 
@@ -516,10 +519,27 @@ export class MemStorage implements IStorage {
       },
     ];
 
+    const samplePartners: Partner[] = [
+      {
+        id: "partner-1",
+        name: "Open Squash",
+        description: "Open Squash is an official partner of USA Racketlon. Their mission is to make squash more accessible to the general public! With 5 state of the art courts and an amazing location in the heart of NYC, we highly recommend checking them out next time you want to play squash in the city. Who knows, you may run into some other Racketlon players while you are there!\n\nThey have helped us introduce more racket athletes to squash through amazing training clinics for beginners and enabled us to conduct singles and team leagues for Racketlon in NYC! Thanks, Open Squash for all you do!",
+        logoUrl: "https://usaracketlon.com/wp-content/uploads/2022/01/capture.png",
+        link: "https://www.opensquash.org/"
+      },
+      {
+        id: "partner-2",
+        name: "Michelle Li",
+        description: "As the world's #10 professional badminton player, Michelle Li has been a Racketlon ambassador for North America, spreading her appreciation for the sport.",
+        link: "https://www.instagram.com/michelleli/?hl=en"
+      }
+    ];
+
     sampleEvents.forEach(event => this.events.set(event.id, event));
     sampleNews.forEach(article => this.news.set(article.id, article));
     sampleResults.forEach(result => this.results.set(result.id, result));
     sampleGallery.forEach(image => this.gallery.set(image.id, image));
+    samplePartners.forEach(partner => this.partners.set(partner.id, partner));
   }
 
   async getUser(id: string): Promise<User | undefined> {
@@ -573,6 +593,10 @@ export class MemStorage implements IStorage {
     return Array.from(this.gallery.values()).sort((a, b) => 
       new Date(b.date).getTime() - new Date(a.date).getTime()
     );
+  }
+
+  async getPartners(): Promise<Partner[]> {
+    return Array.from(this.partners.values());
   }
 }
 

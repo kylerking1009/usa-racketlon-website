@@ -85,5 +85,14 @@ export async function registerRoutes(
     }
   });
 
+  app.get("/api/partners", async (req, res) => {
+    try {
+      const partners = await storage.getPartners();
+      res.json(partners);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch partners" });
+    }
+  });
+
   return httpServer;
 }
