@@ -153,8 +153,7 @@ export default function About() {
                 Gummiarm
               </h3>
               <p className="text-sm text-muted-foreground">
-                If a player cannot mathematically catch up, the match ends early. 
-                This is called a "Gummiarm" victory.
+                Final point to determine the winner if the four rounds results in a tie.
               </p>
             </Card>
           </div>
