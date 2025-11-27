@@ -25,6 +25,31 @@ export default function TeamUSA() {
 
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-16">
+          {/* 2025 Team */}
+          <div className="space-y-6">
+            <div className="flex items-center gap-3">
+              <Trophy className="h-8 w-8 text-primary" />
+              <h2 
+                className="text-3xl font-bold"
+                style={{ fontFamily: 'var(--font-display)' }}
+              >
+                2025 USA Team - World Championships
+              </h2>
+            </div>
+            <Card className="p-8">
+              <CardContent className="space-y-4">
+                <p className="text-muted-foreground font-semibold text-primary">
+                  Team USA Debuts in the World Cup!
+                </p>
+                <p className="text-muted-foreground">
+                  We sent our largest contingent to Rotterdam and everyone had a blast! 
+                  One of our teams pulled off a miraculous win over Switzerland, winning by a single point, 143-142 - 
+                  every point truly counts! Thanks to the heroics of our youngest player, Kyler!
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+
           {/* 2024 Team */}
           <div className="space-y-6">
             <div className="flex items-center gap-3">
