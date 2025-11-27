@@ -3,6 +3,7 @@ import { Users, Mail } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Button } from "@/components/ui/button";
+import sponsorshipImage from "@assets/IMG_7479_1764203877844.jpeg";
 import type { Partner } from "@shared/schema";
 
 export default function Partners() {
@@ -48,8 +49,22 @@ export default function Partners() {
             <p>
               We are excited to announce a multitude of new sponsorship opportunities that will benefit both us and our chosen partners. This means we get to keep making USA Racketlon bigger and better whilst helping to promote our partner companies along the way.
             </p>
+          </div>
+
+          <div className="mt-8 mb-8">
+            <Card className="overflow-hidden">
+              <img 
+                src={sponsorshipImage} 
+                alt="Example of how we could help promote your business"
+                className="w-full h-auto"
+                data-testid="img-sponsorship-example"
+              />
+            </Card>
+          </div>
+
+          <div className="space-y-6 text-muted-foreground max-w-3xl">
             <h3 
-              className="text-xl font-semibold text-foreground mt-8"
+              className="text-xl font-semibold text-foreground"
               style={{ fontFamily: 'var(--font-display)' }}
               data-testid="text-sponsorship-interest"
             >
